@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivek Kumar | Digital Visiting Card</title>
+
+    <style>
+        :root {
+            --primary-color: #0A1F44;   /* DARK BLUE */
+            --accent-color: #F39C12;    /* ORANGE */
+            --bg-light: #f4f6f8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: var(--bg-light);
+        }
+
+        .card {
+            max-width: 420px;
+            margin: 20px auto;
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+        }
+
+        /* HEADER */
+        .header {
+            background: linear-gradient(135deg, var(--primary-color), #081633);
+            color: #fff;
+            text-align: center;
+            padding: 30px 20px;
+            position: relative;
+        }
+
+        .header img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid var(--accent-color);
+            object-fit: cover;
+            margin-bottom: 12px;
+        }
+
+        .header h1 {
+            font-size: 22px;
+            margin-bottom: 4px;
+        }
+
+        .header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        /* SECTION */
+        .section {
+            padding: 18px 20px;
+        }
+
+        .section h2 {
+            font-size: 16px;
+            color: var(--primary-color);
+            margin-bottom: 8px;
+            border-left: 4px solid var(--accent-color);
+            padding-left: 8px;
+        }
+
+        .section p {
+            font-size: 14px;
+            color: #444;
+            line-height: 1.5;
+        }
+
+        /* BUTTONS */
+        .btn {
+            display: block;
+            text-decoration: none;
+            text-align: center;
+            background: var(--primary-color);
+            color: #fff;
+            padding: 12px;
+            border-radius: 8px;
+            margin: 10px 20px;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .btn.orange {
+            background: var(--accent-color);
+            color: #000;
+        }
+
+        .btn.outline {
+            background: #fff;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        /* FOOTER */
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: #777;
+            padding: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+
+    <!-- HEADER -->
+    <div class="header">
+        <!-- 🔴 CHANGE IMAGE NAME HERE -->
+        <img src="c:\Users\WELCOME\OneDrive\Desktop\vive per\vivekimage..jpeg" alt="Vivek Kumar">
+        <h1>Vivek Kumar</h1>
+        <p>Accountant | Designer | Entrepreneur</p>
+    </div>
+
+    <!-- ABOUT -->
+    <div class="section">
+        <h2>About Me</h2>
+        <p>
+            I am an aspiring Chartered Accountant with strong skills in accounting,
+            business studies, graphic design and digital branding.
+        </p>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="section">
+        <h2>Contact Details</h2>
+        <p>📞 +91 9650601391</p>
+        <p>📧 laljeekumar055@gmail.com</p>
+        <p>📍 Ghaziabad, Uttar Pradesh</p>
+    </div>
+
+    <!-- ACTION BUTTONS -->
+    <a class="btn" href="tel:+919650601391">📞 Call Now</a>
+    <a class="btn outline" href="https://wa.me/918766247664">💬 WhatsApp</a>
+
+    <!-- RESUME -->
+    <a class="btn orange" href="C:\Users\WELCOME\OneDrive\Desktop\viv\1000016446.pdf" target="_blank">
+        📄 View / Download Resume
+    </a>
+
+    <div class="footer">
+        © 2026 | Digital Visiting Card
+    </div>
+
+</div>
+
+</body>
+</html>
